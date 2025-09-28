@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Nyx</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-gray-200 font-mono">
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between px-8 py-4 border-b border-gray-800">
+        <div class="flex items-center space-x-3">
+            <img src="assets/logo.jpeg" alt="Team Nyx Logo" class="h-10 w-10 rounded-full border border-gray-700" />
+            <span class="text-xl font-bold tracking-widest">NYX</span>
+        </div>
+        <ul class="flex space-x-6 text-sm uppercase">
+            <li><a href="#about" class="hover:text-purple-400">About</a></li>
+            <li><a href="#projects" class="hover:text-purple-400">Projects</a></li>
+            <li><a href="#team" class="hover:text-purple-400">Team</a></li>
+            <li><a href="#contact" class="hover:text-purple-400">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="h-screen flex flex-col justify-center items-center text-center px-6">
+        <img src="assets/logo.jpeg" alt="Team Nyx Logo"
+            class="h-40 w-40 rounded-full border border-purple-500 shadow-lg shadow-purple-500/20" />
+        <h1 class="mt-6 text-5xl font-bold text-purple-400 tracking-widest">TEAM NYX</h1>
+        <p class="mt-4 text-lg text-gray-400 max-w-2xl">
+            Innovating in the shadows, bringing ideas to light. <br />
+            Hackathon warriors with a hacker-style mindset.
+        </p>
+        <a href="#projects"
+            class="mt-8 px-6 py-3 bg-purple-600 hover:bg-purple-700 rounded-lg shadow-lg shadow-purple-500/30 transition">
+            Explore Our Work
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-purple-400 mb-6">About Us</h2>
+        <p class="text-gray-400">
+            We are a team of passionate hackers, developers, and dreamers.
+            At hackathons, we transform coffee into code, challenges into opportunities, and concepts into
+            groundbreaking solutions.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 px-6 bg-gray-900">
+        <h2 class="text-3xl font-bold text-purple-400 text-center mb-12">Projects</h2>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="p-6 bg-black border border-gray-800 rounded-xl hover:border-purple-500 transition">
+                <h3 class="text-xl font-semibold text-purple-300 mb-2">Project One</h3>
+                <p class="text-gray-400">A brief description of an awesome hackathon project.</p>
+            </div>
+            <div class="p-6 bg-black border border-gray-800 rounded-xl hover:border-purple-500 transition">
+                <h3 class="text-xl font-semibold text-purple-300 mb-2">Project Two</h3>
+                <p class="text-gray-400">Another innovative solution built overnight with passion.</p>
+            </div>
+            <div class="p-6 bg-black border border-gray-800 rounded-xl hover:border-purple-500 transition">
+                <h3 class="text-xl font-semibold text-purple-300 mb-2">Project Three</h3>
+                <p class="text-gray-400">Creative tech magic crafted by Team Nyx.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-20 px-6 max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-purple-400 mb-12">Meet the Team</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+                <h3 class="text-lg font-semibold text-purple-300">Hacker 1</h3>
+                <p class="text-gray-400">Backend & Security</p>
+            </div>
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+                <h3 class="text-lg font-semibold text-purple-300">Hacker 2</h3>
+                <p class="text-gray-400">Frontend & Design</p>
+            </div>
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+                <h3 class="text-lg font-semibold text-purple-300">Hacker 3</h3>
+                <p class="text-gray-400">IoT & AI</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 text-center bg-gray-900">
+        <h2 class="text-3xl font-bold text-purple-400 mb-6">Contact Us</h2>
+        <p class="text-gray-400 mb-8">Want to collaborate or just say hi? Reach out!</p>
+        <a href="mailto:teamnyx@hackathon.com"
+            class="px-6 py-3 bg-purple-600 hover:bg-purple-700 rounded-lg shadow-lg shadow-purple-500/30 transition">
+            teamnyx@hackathon.com
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-600 border-t border-gray-800">
+        © 2025 Team Nyx. Built with 💻 & ☕.
+    </footer>
+</body>
+
+</html>
